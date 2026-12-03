@@ -1,0 +1,16 @@
+version: 0.0.2
+integrations:
+  - tenant_id: 5ade13625558f2c6688d15ce
+    name: Valuestream 1
+    attributes:
+      appEnvOrder:
+        - DEV
+        - QA
+        - PROD
+      directSync: true
+      auto-config: true
+      integrationId: 6b0ed236d3b67628fcaa176e
+      team: Default Team
+      applications:
+        - FirstApp
+    type: ucv-ext-ucd
